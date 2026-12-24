@@ -1,20 +1,20 @@
-{% set version = "2.3.1" %}
+{% set version = "2.3.2" %}
 
 {% set posix = 'm2-' if win else '' %}
 
 package:
   name: r-gbm
-  version: '{{ version|replace("-", "_") }}'
+  version: {{ version|replace("-", "_") }}
 
 source:
   fn: gbm_{{ version }}.tar.gz
   url:
     - {{ cran_mirror }}/src/contrib/gbm_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/gbm/gbm_{{ version }}.tar.gz
-  sha256: cdf7b724c4c1817be067739dfc66e69014a67200ad168d1d6b7cff2b8c3f3e41
+  sha256: a9dd3b7c54c024950e3c61bdcf98edbeb0cfd14db4000d9e25b9234a8daea658
 
 build:
-  number: 1
+  number: 0
   rpaths:
     - lib/R/lib/
     - lib/
